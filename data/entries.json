@@ -48,6 +48,14 @@
     "last_commit": "2026-10-17"
   },
   {
+    "repo": "getdotrelay/tracker",
+    "category": "analytics",
+    "description": "Cookie-less web analytics tracker with an optional paid plan for server-side Meta CAPI and TikTok Events API relay. (by the author)",
+    "license": "MIT",
+    "verified": "2026-12-20",
+    "last_commit": "2026-12-17"
+  },
+  {
     "repo": "growthbook/growthbook",
     "category": "analytics",
     "description": "Feature flags and A/B testing.",

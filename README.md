@@ -84,6 +84,7 @@ Send product emails and alerts.
 
 Know what users do.
 
+- [getdotrelay/tracker](https://github.com/getdotrelay/tracker) ![stars](https://img.shields.io/github/stars/getdotrelay/tracker?style=flat&label=%E2%98%85) - Cookie-less web analytics tracker with an optional paid plan for server-side Meta CAPI and TikTok Events API relay. (by the author) _(MIT)_
 - [growthbook/growthbook](https://github.com/growthbook/growthbook) ![stars](https://img.shields.io/github/stars/growthbook/growthbook?style=flat&label=%E2%98%85) - Feature flags and A/B testing. _(check repo)_
 - [openreplay/openreplay](https://github.com/openreplay/openreplay) ![stars](https://img.shields.io/github/stars/openreplay/openreplay?style=flat&label=%E2%98%85) - Session replay and product analytics you can self-host. _(check repo)_
 - [plausible/analytics](https://github.com/plausible/analytics) ![stars](https://img.shields.io/github/stars/plausible/analytics?style=flat&label=%E2%98%85) - Simple, privacy-friendly web analytics. _(AGPL-3.0)_
