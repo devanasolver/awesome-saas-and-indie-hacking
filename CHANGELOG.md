@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added getdotrelay/tracker (analytics, MIT) to Product analytics.
+
 ## 2026-10-18
 
 - First version: 55 verified repos in 9 categories.
