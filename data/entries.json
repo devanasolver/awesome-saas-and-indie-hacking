@@ -438,5 +438,13 @@
     "license": "MIT",
     "verified": "2026-10-18",
     "last_commit": "2026-10-16"
+  },
+  {
+    "repo": "AceDataCloud/Nexior",
+    "category": "starter",
+    "description": "Self-hostable starter for branded AI chat and media apps with built-in sign-in and payments. Media generation uses paid API credentials. (by the author)",
+    "license": "MIT",
+    "verified": "2026-12-21",
+    "last_commit": "2026-12-21"
   }
 ]
