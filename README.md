@@ -37,6 +37,7 @@
 
 Templates with auth, billing and a dashboard.
 
+- [AceDataCloud/Nexior](https://github.com/AceDataCloud/Nexior) ![stars](https://img.shields.io/github/stars/AceDataCloud/Nexior?style=flat&label=%E2%98%85) - Self-hostable starter for branded AI chat and media apps with built-in sign-in and payments. Media generation uses paid API credentials. (by the author) _(MIT)_
 - [apptension/saas-boilerplate](https://github.com/apptension/saas-boilerplate) ![stars](https://img.shields.io/github/stars/apptension/saas-boilerplate?style=flat&label=%E2%98%85) - Boilerplate for building SaaS apps with Django, React and AWS. _(MIT)_
 - [boxyhq/saas-starter-kit](https://github.com/boxyhq/saas-starter-kit) ![stars](https://img.shields.io/github/stars/boxyhq/saas-starter-kit?style=flat&label=%E2%98%85) - Enterprise-ready SaaS starter kit with teams, SSO and billing. _(Apache-2.0)_
 - [ixartz/SaaS-Boilerplate](https://github.com/ixartz/SaaS-Boilerplate) ![stars](https://img.shields.io/github/stars/ixartz/SaaS-Boilerplate?style=flat&label=%E2%98%85) - Next.js SaaS boilerplate with auth, multi-tenancy and billing. _(MIT)_
